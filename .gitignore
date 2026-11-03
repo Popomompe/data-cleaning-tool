@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+sample_data/*_clean.csv
+sample_data/*_rejected.csv
