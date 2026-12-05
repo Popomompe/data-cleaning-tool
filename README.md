@@ -24,6 +24,9 @@ This creates `contacts_raw_clean.csv` and `contacts_raw_rejected.csv` in `sample
 ```
 python -m unittest discover tests
 ```
+## Sample Output & Tests
+<img width="1920" height="1080" alt="Screenshot (205)" src="https://github.com/user-attachments/assets/78c26da0-2a2c-440c-b71b-ad496e4f403b" />
+
 
 ## Why I built it
 
